@@ -873,7 +873,7 @@ public final class StudioFlags {
     "Respect the Android Gradle plugin's minimum model consumer version (i.e. minimum required Studio version), " +
     "if present in AGP, superseding the hardcoded maximum supported version of AGP. " +
     "This opens the possibility for Studio to open versions of AGP released after it was, if that version of AGP declares " +
-    "that it is compatible.", false);
+    "that it is compatible.", true);
 
   public static final Flag<Boolean> GRADLE_SYNC_PARALLEL_SYNC_ENABLED = new BooleanFlag(
     GRADLE_IDE, "gradle.sync.parallel.sync.enabled", "Enables parallel sync",
